@@ -1,0 +1,4 @@
+corpus/*
+!corpus/labels.json
+unslop/
+__pycache__/

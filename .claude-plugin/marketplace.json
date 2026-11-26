@@ -1,0 +1,11 @@
+{
+  "name": "memeetesh",
+  "owner": { "name": "Memeetesh" },
+  "plugins": [
+    {
+      "name": "unslop-video",
+      "source": "./",
+      "description": "Turns AI-generated promo and project videos into an edit only your project could have made"
+    }
+  ]
+}
