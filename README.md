@@ -4,6 +4,13 @@ A Claude Code skill that turns AI-generated promo videos into an edit only your 
 
 It reads your repo for the real product: README facts, screenshots, logo, brand colors and font. Then it audits the video for 34 slop tells, such as fake UI on fake laptops, glowing filler, morphing hands, candy grade, floaty slow motion, hype voiceover and gradient end cards. Finally it recuts the video with ffmpeg: real screenshots swapped in, brand grade, calm captions, a real end card and loudness at −14 LUFS.
 
+## Two skills, one rule
+
+- **`/unslop-video <clip>`** recuts an existing AI promo.
+- **`/promo-video`** makes a new one from an idea.
+
+Neither guesses. Each reads your repo first, then asks short rounds of multiple-choice questions until every decision is yours or a numbered "Claude's call". It writes a brief and builds only after you say yes.
+
 ## Install
 
 ```
@@ -21,7 +28,7 @@ From your project's root, in Claude Code:
 /unslop-video media/launch.mp4
 ```
 
-Or just ask: "unslop our launch video". It shows you the audit and the plan before rendering. Output lands in `unslop/<clip>/`:
+Or just ask: "unslop our launch video", or "make a 30 s reel for our launch". It shows you its questions and the brief before rendering. `/promo-video` builds with [HyperFrames](https://hyperframes.heygen.com) (`npx hyperframes`). Output lands in `unslop/<clip>/`:
 
 | File | What it is |
 |---|---|

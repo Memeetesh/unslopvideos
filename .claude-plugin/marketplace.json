@@ -5,7 +5,7 @@
     {
       "name": "unslop-video",
       "source": "./",
-      "description": "Turns AI-generated promo and project videos into an edit only your project could have made"
+      "description": "Unslops AI promo videos and makes new ones from scratch, question first"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "unslop-video",
   "version": "0.1.0",
-  "description": "Turns AI-generated promo and project videos into an edit only your project could have made: real UI, real claims, your brand",
+  "description": "Unslops AI promo videos and makes new ones from scratch, asking you the questions first instead of guessing: real UI, real claims, your brand",
   "author": { "name": "Memeetesh" },
   "license": "MIT"
 }

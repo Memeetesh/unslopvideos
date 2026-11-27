@@ -20,6 +20,7 @@ It is **project-specific**. It runs inside the project's repo and reads the real
 | 0. Corpus | 17 labelled clips: the Midnight Softwares reels, symlinked from ~/Videos and labelled in `corpus/labels.json`. All are code-rendered, so **generated-footage clips (Sora, Veo, Kling) are still needed** |
 | 1. Probe | First calibration on 17 clips: 9/9 metric tells caught, 7 false flags. Tell 5 fires on typewriter titles (×3), and tell 12 on deliberate light/dark design (×4). Not retuned until generated footage is in the corpus |
 | 2. Skill | **First real run: all 17 Midnight reels** (§11). 15 recut and verified at every join, 2 judged not worth a render. That run found and fixed 9 skill bugs. Left: run it on generated-footage promos from other projects |
+| 2b. `promo-video` | Built 2026-11-27: a from-scratch, question-first skill (§12). First run: the Midnight AI brains reel, *The Night Shift* |
 | 3. Share asset | To do |
 | 4. Evals + hardening | To do |
 | 5. Launch | To do |
@@ -355,4 +356,47 @@ The run covered 17 reels from the Midnight Softwares site, a client project. All
   - the Kokoro voice on all 13 voiced reels
   - the pre-redesign black/violet brand on 5 reels
 - Three reels needed nothing or nearly nothing: diwali, q17, and the silent duplicate of the scan reel. The triage said so instead of inventing work.
+
+---
+
+## 12. Question first (2026-11-27)
+
+**The change.** Claude used to guess too much. In the Midnight run (§11), it decided by itself:
+- what "sloppy" meant to the person
+- the cut order and the 30 s target
+- that no captions were needed
+- that two reels were fine
+
+Both skills now follow one rule: **nothing reaches the video that the person didn't choose or can't see in the brief.**
+
+1. **Look first.** Read the repo so no question asks what it can answer: product, facts with `file:line`, brand, fonts and their glyph coverage, logo, offers, the site's promises, existing videos, available tools.
+2. **Ask in rounds.**
+   - 2–4 multiple-choice questions a round, each standing alone.
+   - Concrete options from the repo, one recommended with a reason, and honest trade-offs.
+   - Rounds go big to small, and each round's answers are checked against each other and against the site.
+3. **Brief, then one yes.**
+   - `BRIEF.md` / `brief.md` hold the decisions, every on-screen line, every fact's source, and numbered Claude's calls.
+   - The person answers one question: build / change copy / change a call.
+   - "Just do it" skips the questions but never the brief.
+4. **Build, review, preview, then targeted follow-ups.**
+
+**New skill, `skills/promo-video/`.** It makes a video from scratch with HyperFrames, using `references/questions.md` as its question bank. `unslop-video` step 5 is now the same intake for recuts.
+
+**First run: *The Night Shift*.**
+- **The project:** an AI brains campaign reel for Midnight Softwares, in `website-midnightsoftwares/scripts/brain-night-shift/`.
+- **The process:**
+  - Five question rounds, 17 questions in all.
+  - One logic question the answers raised: one owner can't have both freight bills and exam sheets.
+  - Three storylines offered, a brief with 8 Claude's calls, and one yes before building.
+- **The result:**
+  - A 30 s 3D toy-diorama reel: four robots do real demo jobs and report to a constellation brain, and the owner approves on a phone.
+  - 19 timed sound effects.
+  - Reviewed against the spec: safe zones, 360 px read, joins, banned defaults.
+- **Lessons now in the skill:**
+  - Lights without shadows leak between rooms.
+  - A prop has to be reachable by the character that uses it.
+  - `add()` returns the parent.
+  - Text over a busy room needs the room dimmed.
+  - Check the font for ₹.
+  - Land sound peaks, not file starts.
 

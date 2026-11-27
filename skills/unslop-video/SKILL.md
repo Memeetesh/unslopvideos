@@ -50,17 +50,34 @@ The script lives next to this file: `python3 <skill folder>/scripts/unslop.py`. 
    - **`shots`** come from hard cuts only. Template edits that crossfade between scenes report one long shot. Use the sheet and the pauses to find their scenes.
    - **Scrub** before you set a cut point: `unslop.py scrub <clip> <t> <t> ...` writes one row of 12 stamped frames, 0.1 s apart, around each time, all in one image. In a dissolve both headlines are faint. Start a segment on the first frame where the old scene is fully gone, and end one before the next dissolve starts. Voice pauses alone miss by up to a second when the scenes outlast their lines.
 3. **Audit.** Go through [references/tells.md](references/tells.md) and list every tell you find, one line each, as `#number  timestamp  evidence`.
-4. **Triage.**
-   - **Heavy slop** means many tells across footage, words and brand. Run every pass.
-   - **Light slop** means a mostly working promo. Fix only what the audit found and keep its look and structure.
-   - **No slop** means you say so and suggest at most two changes with exact values. Stop there.
-5. **Direction, then stop.** Write these lines, then show the audit, the direction and the segment list, and wait for the user's answer. Skip the wait only if they said to just do it.
-   - **Product:** what it does and for whom, in one plain sentence.
-   - **Claim:** the one true thing the video should land, from the facts.
-   - **Proof:** which real footage shows it, and where it goes in the edit.
-   - **Look:** the base look plus the brand color, and the reason for both.
-   - **Targets:** platforms, with aspect and length for each.
-   - **Can't fix:** what needs a regenerated shot or a re-recorded voice.
+4. **Triage.** Classify each clip, then show the person your audit before anything is cut:
+   - **Heavy slop:** many tells across the footage, the words and the brand. Every pass.
+   - **Light slop:** a mostly working promo. Fix only what the audit found, and keep its look and structure.
+   - **No slop:** say so and suggest at most two changes with exact values.
+
+   Your triage is a proposal, not a verdict. When the person said something was sloppy and you see light or no slop, ask what they see before deciding they're wrong.
+5. **Ask, then brief, then one yes.** Don't guess what the person wants the recut to be. Ask with the question tool, in one or two rounds of 2–4 questions, each with concrete options, one marked "(Recommended)" with a reason. Skip any question the repo or the probe already answers.
+   - **What feels sloppy to them.** List the tells you found as options (multi-select). Their answer decides which passes run.
+   - **Targets:** platform, aspect and length, with options like "~25 s Reels" or "keep the full length".
+   - **What must stay:** a scene, a line, a disclosure or the end card. **What must go.**
+   - **Captions:** none (the video already has burned-in text) / captions for muted viewing / re-record the voice.
+   - **When several clips are one campaign:** the same treatment for all, or per clip.
+
+   Then write `unslop/<clip>/brief.md`:
+   - their answers
+   - your direction lines:
+     - **Product:** what it does and for whom, in one plain sentence.
+     - **Claim:** the one true thing the video should land, from the facts.
+     - **Proof:** which real footage shows it, and where it goes in the edit.
+     - **Look:** the base look plus the brand color, and the reason for both.
+     - **Targets:** platforms, with aspect and length for each.
+     - **Can't fix:** what needs a regenerated shot, a re-recorded voice, or a change in the repo's video source.
+   - the segment list with source times and what each shows
+   - numbered **Claude's calls** for every choice they didn't make
+
+   Show it and ask one question: build it / change something. Render only on a yes.
+
+   When they say "just do it", skip the questions but not the brief: take your recommendations, list every one as a Claude's call, show the brief, then render.
 6. **Render.** Write `unslop/<clip>/edit.json` in the format in [references/recipes.md](references/recipes.md) and run `unslop.py render unslop/<clip>/edit.json`. It prints the before and after flags and writes `edit.sh`, which reruns the exact ffmpeg command.
 7. **Verify.** Look at the after `sheet.png` and the strips, and check that:
    - the product shows within 2 s
@@ -133,6 +150,7 @@ Posting      Platforms require an AI-generated label on realistic synthetic vide
 ## Checklist
 
 - [ ] project.md written from the repo or the user's answers, and every claim in the video traces to it
+- [ ] The person answered the intake questions (or said "just do it"), saw `brief.md` with every Claude's call numbered, and said yes before the render
 - [ ] The product or the problem is on screen within 2 s
 - [ ] No fake UI, mangled logo, morph, gibberish text or degraded tail left in a kept segment
 - [ ] No shot runs a generator default length, and the total fits the target
