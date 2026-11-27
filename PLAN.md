@@ -385,7 +385,7 @@ Both skills now follow one rule: **nothing reaches the video that the person did
 **First run: *The Night Shift*.**
 - **The project:** an AI brains campaign reel for Midnight Softwares, in `website-midnightsoftwares/scripts/brain-night-shift/`.
 - **The process:**
-  - Five question rounds, 17 questions in all.
+  - Five question rounds, 15 questions in all, then one "Build it?".
   - One logic question the answers raised: one owner can't have both freight bills and exam sheets.
   - Three storylines offered, a brief with 8 Claude's calls, and one yes before building.
 - **The result:**

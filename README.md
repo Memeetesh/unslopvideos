@@ -5,6 +5,10 @@
 - **`/promo-video`** makes a promo, launch or campaign reel from scratch.
 - **`/unslop-video`** recuts an AI-generated promo you already have.
 
+<p align="center"><img src="docs/night-shift.gif" width="300" alt="The Night Shift: toy robots do a distributor's night work, report to a constellation brain, and the owner approves on a phone"></p>
+
+*The Night Shift*: a 30 s campaign reel for [Midnight Softwares](https://midnightsoftwares.in), made with `/promo-video` from a one-line idea. It took five rounds of questions and one yes before anything was built. Every number on screen comes from the product's own demos.
+
 ## The one rule: Claude asks, it doesn't guess
 
 A video made from a one-line idea is mostly guesses: the length, the look, the claims, the voice, the ending. Both skills turn those guesses into questions before anything is built:

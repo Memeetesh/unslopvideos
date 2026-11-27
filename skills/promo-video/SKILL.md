@@ -30,7 +30,7 @@ A video made from a one-line idea is mostly guesses: the length, the look, who i
 Never ask what the repo can answer. Before the first question, read:
 
 - **Product and audience:** the README, site copy (`content/`, `site.ts`, landing pages), `docs/BRAND.md` or similar.
-- **Facts:** every number that could appear on screen, with its source as `file:line`. Tests that assert demo numbers are the best source.
+- **Facts:** every number that could appear on screen, with its source as `file:line`. Tests that assert demo numbers are the best source. A number read off a video ("the product appears at 10 s") gets frame-scrubbed (`unslop.py scrub`), not estimated from a contact sheet.
 - **Offers and CTAs:** the booking link, pre-booking caps and the URL, verbatim.
 - **What the site promises:** for example "with a person signing off". A video that contradicts it needs a question, not a silent choice.
 - **Brand:**
