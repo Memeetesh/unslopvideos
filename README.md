@@ -1,5 +1,7 @@
 # unslop-video
 
+Created by Meetesh Sarvaiya ([LinkedIn](https://www.linkedin.com/in/meetesh-sarvaiya-65443a373)), CTO at [Midnight Softwares](https://midnightsoftwares.in).
+
 **Early access, v0.1.** Two Claude Code skills for product videos that look like *your* product, not like every other AI promo:
 
 - **`/promo-video`** makes a promo, launch or campaign reel from scratch.
@@ -81,6 +83,10 @@ Found a rough edge? [Open an issue](https://github.com/Memeetesh/unslopvideos/is
 - Invent claims, numbers, testimonials or customer logos. Every number on screen traces to your repo or to you.
 - Make a real person appear to say or do something.
 - Make footage pass as real. It makes AI promos better, not undetectable.
+
+## Hire me to make it
+
+Would rather have a person do it? I'll make one 30 s product reel for your launch, from your repo's real product, in 3 days. DM me on [LinkedIn](https://www.linkedin.com/in/meetesh-sarvaiya-65443a373).
 
 ## Credits
 
