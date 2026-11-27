@@ -12,6 +12,19 @@ A video made from a one-line idea is mostly guesses: the length, the look, who i
 
 **The rule:** nothing reaches the video that the person didn't choose or can't see in the brief.
 
+## 0. Before the first question
+
+- **The build tool:** this skill builds with HyperFrames. If `/hyperframes` isn't in your skill list, tell the person in one line to run `npx hyperframes skills` (it installs the HyperFrames skills, free, needs Node 18+), and wait until they say it's done. Ask your questions meanwhile, since nothing is built before the yes.
+- **No repo:** if the working directory isn't the product's repo, round 1 starts with what the repo would have answered, in one round:
+  - the product and who it's for
+  - the URL
+  - a logo file
+  - one or two brand colours
+  - 1–3 real numbers they can stand behind
+  - screenshots, if they have them
+
+  Mark every fact as theirs in the brief.
+
 ## 1. Look first
 
 Never ask what the repo can answer. Before the first question, read:
